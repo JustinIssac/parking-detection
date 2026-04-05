@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large dataset — download separately from cnrpark.it
+data/CNRPark-EXT/
+
+# Generated model weights — produced by running the notebook
+models/parking_model.h5
+models/car_parking_model.h5
+
+# Generated perspective matrix — produced during manual calibration
+hard_perspective_matrix.npy
+*.npy
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
